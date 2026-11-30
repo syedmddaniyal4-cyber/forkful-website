@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forkful – Food Delivery</title>
+<meta name="description" content="Order from local kitchens and track your delivery live.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&display=swap">
+<style>
+body{margin:0;font-family:'Inter',sans-serif;color:#14181F;background:#fff}
+a{color:#14181F;text-decoration:none}a:hover{color:#C93418}
+a[style*="min-height:120px"]:hover{color:inherit;opacity:.9}
+.tab{min-height:44px;padding:0 24px;border:2px solid #14181F;border-radius:999px;font:700 16px 'Space Grotesk',sans-serif;cursor:pointer;background:#fff;color:#14181F}
+.tab[aria-selected="true"]{background:#14181F;color:#fff}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+</style>
+</head>
+<body>
+<div style="width:auto;display:flex;flex-direction:column">
+
+<header style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:20px 48px;max-width:1280px;margin:0 auto;width:100%;box-sizing:border-box">
+<div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:28px;color:#C93418">Forkful</div>
+<nav style="display:flex;gap:28px;flex-wrap:wrap;font-weight:500">
+<a href="#browse">Browse</a><a href="#how">How it works</a><a href="#cuisines">Cuisines</a><a href="#partners">Partner with us</a>
+</nav>
+<button style="min-height:44px;padding:0 24px;border:0;border-radius:999px;background:#14181F;color:#fff;font:500 16px 'Inter',sans-serif">Sign in</button>
+</header>
+
+<section style="display:flex;flex-wrap:wrap;align-items:center;gap:48px;padding:64px 48px;max-width:1280px;margin:0 auto;width:100%;box-sizing:border-box">
+<div style="flex:1 1 440px;display:flex;flex-direction:column;gap:24px">
+<h1 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:64px;line-height:1.05;letter-spacing:-1px">Hot food, at your door.</h1>
+<p style="margin:0;font-size:20px;line-height:1.5;color:#3D4552;max-width:520px">Order from local kitchens you love. Track your courier live and eat while it is still steaming.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;max-width:560px">
+<label for="addr" style="position:absolute;left:-9999px">Delivery address</label>
+<input id="addr" placeholder="Enter your delivery address" style="flex:1 1 260px;min-height:52px;padding:0 20px;border:2px solid #14181F;border-radius:12px;font:400 16px 'Inter',sans-serif">
+<button style="min-height:52px;padding:0 28px;border:0;border-radius:12px;background:#C93418;color:#fff;font:700 16px 'Space Grotesk',sans-serif">Find food</button>
+</div>
+</div>
+<div style="flex:1 1 360px;min-height:380px;border-radius:32px;background:#F6C94C;display:flex;align-items:center;justify-content:center">
+<svg viewBox="0 0 200 200" width="260" height="260" role="img" aria-label="Delivery bag with a steaming bowl">
+<rect x="40" y="70" width="120" height="110" rx="14" fill="#C93418"/>
+<path d="M70 70v-14a30 30 0 0 1 60 0v14" fill="none" stroke="#14181F" stroke-width="8" stroke-linecap="round"/>
+<path d="M70 120h60" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+<path d="M80 36c-8-8 8-14 0-24M100 32c-8-8 8-14 0-24M120 36c-8-8 8-14 0-24" fill="none" stroke="#14181F" stroke-width="5" stroke-linecap="round"/>
+</svg>
+</div>
+</section>
+
+<section id="browse" style="padding:72px 48px 0">
+<div style="max-width:1184px;margin:0 auto;display:flex;flex-direction:column;gap:28px">
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:40px">Browse Forkful</h2>
+<div role="tablist" style="display:flex;flex-wrap:wrap;gap:8px">
+<button role="tab" class="tab" data-tab="restaurants" aria-selected="true">Restaurants</button><button role="tab" class="tab" data-tab="offers" aria-selected="false">Offers</button><button role="tab" class="tab" data-tab="groceries" aria-selected="false">Groceries</button><button role="tab" class="tab" data-tab="orders" aria-selected="false">Orders</button>
+</div>
+<div data-panel="restaurants"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px"><div style="background:#F4F1EA;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:8px;min-height:120px;box-sizing:border-box"><h3 style="margin:0;font-size:20px">Local kitchens</h3><p style="margin:0;line-height:1.5;color:#3D4552">Pizza, noodles and more from places near you. [RESTAURANT NAME]</p></div><div style="background:#DCE9E2;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:8px;min-height:120px;box-sizing:border-box"><h3 style="margin:0;font-size:20px">Fast delivery</h3><p style="margin:0;line-height:1.5;color:#3D4552">Filter to kitchens that can reach you quickly.</p></div><div style="background:#F4D9D2;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:8px;min-height:120px;box-sizing:border-box"><h3 style="margin:0;font-size:20px">Top rated</h3><p style="margin:0;line-height:1.5;color:#3D4552">Sort by customer ratings once you enter your address.</p></div></div></div>
+<div data-panel="offers" hidden><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px"><div style="background:#F6E7B0;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:8px;min-height:120px;box-sizing:border-box"><h3 style="margin:0;font-size:20px">First order</h3><p style="margin:0;line-height:1.5;color:#3D4552">Show new-customer deals here. [OFFER DETAILS]</p></div><div style="background:#DCE9E2;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:8px;min-height:120px;box-sizing:border-box"><h3 style="margin:0;font-size:20px">Free delivery days</h3><p style="margin:0;line-height:1.5;color:#3D4552">Highlight weekly delivery promotions. [OFFER DETAILS]</p></div><div style="background:#F4D9D2;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:8px;min-height:120px;box-sizing:border-box"><h3 style="margin:0;font-size:20px">Group orders</h3><p style="margin:0;line-height:1.5;color:#3D4552">Share a cart with friends and split the bill.</p></div></div></div>
+<div data-panel="groceries" hidden><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px"><div style="background:#DCE9E2;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:8px;min-height:120px;box-sizing:border-box"><h3 style="margin:0;font-size:20px">Fresh produce</h3><p style="margin:0;line-height:1.5;color:#3D4552">Fruit, veg and pantry basics delivered with your meal.</p></div><div style="background:#F4F1EA;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:8px;min-height:120px;box-sizing:border-box"><h3 style="margin:0;font-size:20px">Household</h3><p style="margin:0;line-height:1.5;color:#3D4552">Essentials from partner shops. [PARTNER SHOPS]</p></div><div style="background:#F6E7B0;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:8px;min-height:120px;box-sizing:border-box"><h3 style="margin:0;font-size:20px">Late night</h3><p style="margin:0;line-height:1.5;color:#3D4552">Snacks and drinks when the kitchens close.</p></div></div></div>
+<div data-panel="orders" hidden><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px"><div style="background:#F4F1EA;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:8px;min-height:120px;box-sizing:border-box"><h3 style="margin:0;font-size:20px">Live tracking</h3><p style="margin:0;line-height:1.5;color:#3D4552">See your courier on the map from pickup to doorstep.</p></div><div style="background:#F4D9D2;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:8px;min-height:120px;box-sizing:border-box"><h3 style="margin:0;font-size:20px">Past orders</h3><p style="margin:0;line-height:1.5;color:#3D4552">Reorder favourites in a single tap.</p></div><div style="background:#DCE9E2;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:8px;min-height:120px;box-sizing:border-box"><h3 style="margin:0;font-size:20px">Help</h3><p style="margin:0;line-height:1.5;color:#3D4552">Report an issue or contact support about an order.</p></div></div></div>
+</div>
+</section>
+
+<section id="how" style="background:#F4F1EA;padding:72px 48px">
+<div style="max-width:1184px;margin:0 auto;display:flex;flex-direction:column;gap:40px">
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:40px">How it works</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px">
+<div style="background:#fff;border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:12px">
+<div style="font-family:'Space Grotesk',sans-serif;font-size:44px;font-weight:700;color:#C93418">1</div>
+<h3 style="margin:0;font-size:22px">Pick a place</h3>
+<p style="margin:0;line-height:1.5;color:#3D4552">Browse restaurants near you and filter by cuisine, diet or delivery time.</p>
+</div>
+<div style="background:#fff;border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:12px">
+<div style="font-family:'Space Grotesk',sans-serif;font-size:44px;font-weight:700;color:#C93418">2</div>
+<h3 style="margin:0;font-size:22px">Build your order</h3>
+<p style="margin:0;line-height:1.5;color:#3D4552">Customise dishes, add notes for the kitchen and pay securely in a tap.</p>
+</div>
+<div style="background:#fff;border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:12px">
+<div style="font-family:'Space Grotesk',sans-serif;font-size:44px;font-weight:700;color:#C93418">3</div>
+<h3 style="margin:0;font-size:22px">Track and enjoy</h3>
+<p style="margin:0;line-height:1.5;color:#3D4552">Watch your courier on the map and get a heads-up when they arrive.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="cuisines" style="padding:72px 48px">
+<div style="max-width:1184px;margin:0 auto;display:flex;flex-direction:column;gap:32px">
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:40px">What are you craving?</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px">
+<a href="#" style="min-height:120px;border-radius:20px;background:#1F7A5A;color:#fff;padding:24px;display:flex;align-items:flex-end;font:700 22px 'Space Grotesk',sans-serif">Pizza</a>
+<a href="#" style="min-height:120px;border-radius:20px;background:#14181F;color:#fff;padding:24px;display:flex;align-items:flex-end;font:700 22px 'Space Grotesk',sans-serif">Sushi</a>
+<a href="#" style="min-height:120px;border-radius:20px;background:#C93418;color:#fff;padding:24px;display:flex;align-items:flex-end;font:700 22px 'Space Grotesk',sans-serif">Burgers</a>
+<a href="#" style="min-height:120px;border-radius:20px;background:#F6C94C;color:#14181F;padding:24px;display:flex;align-items:flex-end;font:700 22px 'Space Grotesk',sans-serif">Curry</a>
+<a href="#" style="min-height:120px;border-radius:20px;background:#DCE9E2;color:#14181F;padding:24px;display:flex;align-items:flex-end;font:700 22px 'Space Grotesk',sans-serif">Salads</a>
+<a href="#" style="min-height:120px;border-radius:20px;background:#F4D9D2;color:#14181F;padding:24px;display:flex;align-items:flex-end;font:700 22px 'Space Grotesk',sans-serif">Desserts</a>
+</div>
+</div>
+</section>
+
+<section id="partners" style="padding:0 48px 72px">
+<div style="max-width:1184px;margin:0 auto;border-radius:32px;background:#14181F;color:#fff;padding:56px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;box-sizing:border-box">
+<div style="flex:1 1 360px;display:flex;flex-direction:column;gap:12px">
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:36px">Run a kitchen? Deliver with Forkful.</h2>
+<p style="margin:0;line-height:1.5;color:#D5DAE1">Reach new customers and manage orders from one simple dashboard.</p>
+</div>
+<button style="min-height:52px;padding:0 32px;border:0;border-radius:12px;background:#F6C94C;color:#14181F;font:700 16px 'Space Grotesk',sans-serif">Become a partner</button>
+</div>
+</section>
+
+<footer style="border-top:1px solid #E3E0D8;padding:32px 48px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;color:#3D4552;font-size:14px">
+<span>Forkful. Good food, delivered.</span>
+<span style="display:flex;gap:20px"><a href="#">Help</a><a href="#">Terms</a><a href="#">Privacy</a></span>
+</footer>
+
+</div>
+
+<script>
+document.querySelectorAll('.tab').forEach(function(t){
+  t.addEventListener('click',function(){
+    document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-selected',x===t?'true':'false');});
+    document.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=p.dataset.panel!==t.dataset.tab;});
+  });
+});
+</script>
+</body>
+</html>
